@@ -1,0 +1,14 @@
+- Authentication
+  - registration
+  - login
+  - logout
+  
+- Post
+  - create
+  - show
+  - delete
+  - post update
+
+- Users
+  - followers
+  - following
